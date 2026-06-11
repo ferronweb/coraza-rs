@@ -1,0 +1,21 @@
+[package]
+name = "coraza-sys"
+version = "3.7.0"
+edition = "2021"
+links = "coraza"
+description = "Raw FFI bindings to OWASP Coraza WAF"
+license = "Apache-2.0"
+readme = "../README.md"
+authors = ["Dorian Niemiec <dorian@ferron.sh>"]
+keywords = ["securty", "waf", "coraza", "modsecurity", "FFI"]
+categories = ["web-programming", "security"]
+documentation = "https://docs.rs/coraza-sys"
+repository = "https://github.com/ferronweb/coraza-rs"
+
+[build-dependencies]
+bindgen = "0.72"
+
+[features]
+default = ["static"]
+static = []
+shared = []

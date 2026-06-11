@@ -1,0 +1,20 @@
+[package]
+name = "coraza-examples"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+coraza = { workspace = true }
+
+[[bin]]
+name = "simple_get"
+path = "./src/simple_get/main.rs"
+
+[[bin]]
+name = "deny_rule"
+path = "./src/deny_rule/main.rs"
+
+[[bin]]
+name = "with_callbacks"
+path = "./src/with_callbacks/main.rs"

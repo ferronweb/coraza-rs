@@ -1,0 +1,19 @@
+[package]
+name = "coraza"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Safe Rust bindings to OWASP Coraza WAF"
+readme = "../README.md"
+authors = ["Dorian Niemiec <dorian@ferron.sh>"]
+keywords = ["securty", "waf", "coraza", "modsecurity"]
+categories = ["web-programming", "security"]
+documentation = "https://docs.rs/coraza"
+repository = "https://github.com/ferronweb/coraza-rs"
+
+[dependencies]
+coraza-sys = { workspace = true }
+thiserror = "2"
+
+[dev-dependencies]
+tempfile = "3"

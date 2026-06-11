@@ -1,0 +1,6 @@
+/target
+go/_obj/
+go/_cgo_*.o
+go/*.a
+go/*.h
+go/headers/
